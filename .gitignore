@@ -1,0 +1,17 @@
+# Binaries
+/bin/
+*.exe
+*.test
+*.out
+*.prof
+
+# Local cluster state (scripts/cluster.sh, scripts/cluster.ps1)
+/.cluster/
+/data/
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
